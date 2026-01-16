@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paragon Reports - Baseline Analysis</title>
+    <link rel="icon" type="image/png" href="pictures/ATOM_logo_crop.png">
+    <link rel="stylesheet" href="css/viewer.css">
+</head>
+<body>
+    <div class="viewer-container">
+        <!-- Blue Sidebar (full height) -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-title">
+                    <h1>Paragon</h1>
+                    <p>Baseline Reports</p>
+                </div>
+            </div>
+
+            <div class="sidebar-divider"></div>
+
+            <div class="sidebar-toc" id="toc-container">
+                <div class="toc-loading">
+                    <div class="spinner"></div>
+                    <span>Loading table of contents...</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Right side: top nav + content -->
+        <div class="main-area">
+            <!-- Top Navigation Bar -->
+            <header class="top-nav">
+                <nav class="report-tabs">
+                    <button class="tab active" data-report="demand">
+                        <img src="pictures/demand.png" alt="" class="tab-icon">
+                        <span>Demand</span>
+                    </button>
+                    <button class="tab" data-report="inventory">
+                        <img src="pictures/inventory.png" alt="" class="tab-icon">
+                        <span>Inventory</span>
+                    </button>
+                    <button class="tab" data-report="network">
+                        <img src="pictures/network.png" alt="" class="tab-icon">
+                        <span>Network</span>
+                    </button>
+                </nav>
+            </header>
+
+            <!-- Content Area with iframe -->
+            <main class="content">
+                <div class="loading-overlay" id="loading-overlay">
+                    <div class="loading-spinner"></div>
+                    <p>Loading report...</p>
+                </div>
+                <iframe
+                    id="report-frame"
+                    src="Demand Baseline.html"
+                    title="Report Content"
+                ></iframe>
+            </main>
+        </div>
+    </div>
+    <script src="js/viewer.js"></script>
+</body>
+</html>
